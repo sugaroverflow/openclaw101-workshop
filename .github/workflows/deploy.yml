@@ -24,7 +24,7 @@ jobs:
           node-version: 20
           cache: npm
       - run: npm ci
-      - run: npm run build -- --base /openclaw101-workshop/
+      - run: npx slidev build slides.md --base /openclaw101-workshop/
       - uses: actions/configure-pages@v5
         with:
           enablement: true
