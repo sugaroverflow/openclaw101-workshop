@@ -1,0 +1,17 @@
+{
+  "name": "openclaw101-workshop",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "NODE_OPTIONS='--no-experimental-webstorage' slidev slides.md --open",
+    "build": "NODE_OPTIONS='--no-experimental-webstorage' slidev build slides.md",
+    "export": "NODE_OPTIONS='--no-experimental-webstorage' slidev export slides.md"
+  },
+  "devDependencies": {
+    "@iconify-json/logos": "^1.2.11",
+    "@iconify-json/simple-icons": "^1.2.83",
+    "@slidev/cli": "^52.15.2",
+    "@slidev/theme-default": "^0.25.0",
+    "@slidev/theme-seriph": "^0.25.0"
+  }
+}
