@@ -57,13 +57,11 @@ class: title-slide
 <!--
 Hi everyone — OpenClaw 101 for Campaign Lab.
 
-I'm Fatima, sugaroverflow online. I've been running ClawClub and ClawCon London, and this space moves fast.
+I heard you've been wanting to learn more about this space, so today we'll go through the terminology together, then actually hack on something.
 
-Not a coding bootcamp. I'm not going to turn anyone into an AI engineer in 25 minutes.
+Some of you may know I've been using OpenClaw since it came out earlier this year. I run ClawClub — our monthly hack nights — and co-organised ClawCon London in April. Nearly 900 people showed up for an evening about personal AI agents, which tells you something about how fast this is moving.
 
-Enough language and examples that when someone says agents, skills, workflows, or factories, it makes sense — not startup pitch deck bingo.
-
-Then we hack — build or sketch one small thing that might actually help you.
+This isn't a coding bootcamp. I'm not going to turn anyone into an AI engineer in the next hour. The goal is orientation — enough language and context that when someone says "agents," "skills," or "factories," you know what they mean — and then we build or sketch one small thing together.
 -->
 
 ---
@@ -86,9 +84,11 @@ You'll leave knowing what's out there, what the words mean, and where you might 
 </div>
 
 <!--
-When a space moves this fast, it's easy to feel fully in or completely out. You're not.
+When a space moves this fast, it's easy to feel like you're either fully in or completely outside of it. That's not true.
 
-You don't need every framework name — just enough to look at a tool and say: persistent assistant, browser experiment, probably overkill, might help me next week.
+You don't need to memorise every model name or framework. What you need is enough orientation to look at a tool and say: okay, that's a persistent assistant, that's a browser experiment, that's probably overkill for me, that one might actually help next week.
+
+That's what today is — a map of the landscape, not a bootcamp.
 -->
 
 ---
@@ -112,9 +112,17 @@ class: text-center
 </div>
 
 <!--
-Two parts: survey the tech and the words, then time to hack.
+Walk through each bullet:
 
-Wire up OpenClaw, sketch a workflow, build a briefing bot, ask us which tool fits. Everyone leaves with a practical next step.
+Get oriented — the field is moving quickly and the vocabulary keeps shifting. Agents, skills, factories — we'll define all of that.
+
+Learn the vocabulary — so when you read docs or hear people at events, you're not lost.
+
+See what people are actually building — not hype demos, real Telegram bots and briefing workflows from the community.
+
+Leave with something to try — that's the hack session at the end.
+
+Two parts today: first the survey, then time to hack. Hack broadly — wire up OpenClaw, sketch a workflow, build a briefing prompt, ask us which tool fits your idea. Everyone leaves with a different next step, and that's fine.
 -->
 
 ---
@@ -124,12 +132,15 @@ layout: quote
 > Agents are less about magic intelligence and more about **workflows, orchestration, memory, and operational systems**.
 
 <!--
-Hype: the computer is alive, it can do everything.
+The hype version of agents: the computer is alive now, it can do everything, we're all going to be replaced by Friday.
 
-Useful: agents connect models to tools, memory, instructions, channels, workflows.
+The useful version is much more boring and much more powerful. Agents connect a model to tools, memory, instructions, channels, and workflows. The model is one piece.
 
-The question isn't "is the model smart?" — it's "what system have you put around it?" What does it know, what can it access, what is it allowed to do, where does a human review it?
+So the important question isn't "is the model smart enough?" It's "what system have you put around it?"
 
+What does it know? What can it access? What is it allowed to do? Where does a human review it? What happens when it's wrong?
+
+That's agent design — and it's mostly workflow design, not wizardry.
 -->
 
 ---
@@ -139,11 +150,13 @@ layout: quote
 > The important shift is from AI that **answers questions** → AI that **participates in systems**.
 
 <!--
-We're used to AI in a tab — ask, get an answer, take it somewhere else.
+We're used to AI as something in a browser tab. You ask a question, get an answer, copy it into Gmail or a Google Doc, close the tab, start again tomorrow.
 
-Agent systems participate in the flow of work: channels, documents, Telegram groups, campaign spreadsheets.
+Agent systems participate in the actual flow of work. They sit closer to your tools, your channels, your documents, your Telegram groups, your campaign spreadsheets.
 
-For organisers that's the point — coordination, memory, noticing what changed, following up.
+For organisers and campaigners that's the whole point. Your work isn't just writing — it's coordination, memory, noticing what changed, following up, making sure the right person sees the right thing at the right time.
+
+That's the shift this quote is naming.
 -->
 
 ---
@@ -159,9 +172,11 @@ layout: quote
 > Most AI tools today answer questions. Agent systems try to **do things**.
 
 <!--
-We met AI through chatbots — write this email, summarise this article. Useful.
+Most of us met AI through chatbots. Write this email, summarise this article, explain this policy paragraph. Genuinely useful.
 
-Now: what happens when it can use tools? Look things up, read files, send messages, monitor a channel, remember context? That's agents.
+But the interesting question now is: what happens when the AI can use tools? Look things up on the web, read a file, call an API, send a message to a channel, monitor something on a schedule, remember what happened last week?
+
+That's the shift from answering questions to doing things. That's agents.
 -->
 
 ---
@@ -204,15 +219,15 @@ Static software → systems that **participate** in the work. Your inbox, your c
 </div>
 
 <!--
-Council website every morning — anything relevant changed?
+Walk the left column — these should feel ordinary, not sci-fi.
 
-Volunteer channel — collect unanswered questions.
+Book meetings, monitor inboxes, summarise a busy community channel, run a research task, interact in Discord or Telegram, handle repetitive ops work, coordinate across tools. None of this requires imagining a superintelligence.
 
-Consultation doc → plain-English briefing.
+Give concrete examples if you have time:
 
-Event logistics: FAQs, reminders, post-event summary.
+An assistant that checks a council website every morning and tells you if anything relevant changed. One that watches a volunteer channel and collects unanswered questions. One that turns a consultation PDF into a plain-English briefing. One that handles event FAQs and reminders.
 
-None of these need a giant superintelligence. Small operational helpers. Software used to be something you operated; now it can operate on your behalf, within limits you set.
+Right column — the broader shift. We used to click through software. Increasingly we express intent and something operates on our behalf, within limits we set. Static software → systems that participate in the work — your inbox, your channel, your campaign.
 -->
 
 ---
@@ -243,7 +258,15 @@ layout: section
 </div>
 
 <!--
-Not one breakthrough — three things got good enough at once: better models, reliable-enough tool use, and mature open-source infrastructure. Then everyone says "agent" in meetings.
+Why now? Not one breakthrough — three things got good enough at the same time.
+
+One: models got dramatically better. Longer context, better instruction-following, cheaper to run.
+
+Two: tool use became reliable enough. Not perfect — still weird sometimes — but reliable enough that people started building real systems around it.
+
+Three: open-source infrastructure matured. You don't need to be inside OpenAI or Google to run an agent anymore.
+
+When those three land together, suddenly everyone says "agent" in meetings.
 -->
 
 ---
@@ -287,9 +310,11 @@ Modern models can:
 </div>
 
 <!--
-Don't memorise model names. The point: many capable models now, not just one — cheaper, open-weight, long-context, different strengths.
+Left column — what modern models can actually do now. Reason through multi-step problems, hold whole documents or weeks of chat in context, call tools and APIs, work across files and browsers and channels.
 
-For agents the model is the brain-ish part. Without tools and context it's still mostly a chatbot.
+Right column — logos are just "in the wild." Don't memorise them. The point is we now have many capable models, not just one. Cheaper options, open-weight models, long-context models, models that are good at different things.
+
+For agent systems, the model is the brain-ish part. But a model without tools, memory, and a clear job is still mostly a chatbot in a tab.
 -->
 
 ---
@@ -323,12 +348,18 @@ This created the **"agent" explosion**.
 </div>
 
 <!--
-Tool use is the unlock — search, read PDFs, call APIs, send messages. Also where risk enters: what can it access, what can it change, who approves?
+Tool use is the practical unlock. Search the web, read and write files, call APIs, execute code, keep memory across sessions.
+
+A model that only answers from inside the chat window is useful but limited. A model that can call tools interacts with the world around it — and that's why people started calling them agents.
+
+This is also where risk enters. The moment you connect AI to tools, the questions become: what can it access, what can it change, who approves the action, what happens when it goes wrong?
+
+Exciting and supervision-heavy at the same time.
 -->
 
 ---
 
-## 3. Open-Source Infrastructure Matured
+## 3. Open-Source Infrastructure*
 
 <div class="tool-grid compact">
 
@@ -350,7 +381,11 @@ You can build operational AI without a massive infrastructure team.
 </div>
 
 <!--
-Not every tool here is perfect — some are fiddly, held together with string and optimism. But people can build small operational AI without being inside a giant tech company. That matters for campaigns and communities.
+These are always-on agent platforms — not chatbots, not model providers. OpenClaw, Hermes, NanoClaw, Kimi Agent. We'll go through each one shortly.
+
+Not every tool here is perfect. Some are fiddly, moving quickly, held together with string and optimism and three environment variables.
+
+But the direction is clear: people outside giant tech companies can now build small operational AI systems. That matters for civic tech, campaigns, communities — people with real coordination problems can prototype their own tools.
 -->
 
 ---
@@ -372,9 +407,13 @@ These benchmarks exist. Most useful systems are still judged by whether the work
 </div>
 
 <!--
-Benchmark vocab if you hear these names: SWE-Bench (code), OSWorld/WebArena (computer use), GAIA (multi-step tools).
+You might hear these benchmark names in articles or on Twitter, so here's just enough vocabulary.
 
-Our benchmark is simpler: does the workflow actually help anyone do their job?
+SWE-Bench — can the agent write and fix real code? OSWorld and WebArena — can it use a computer or browse the web like a person? GAIA — multi-step reasoning with tools.
+
+These are useful signals for researchers. They are not the same as asking: does this workflow actually help my organisation?
+
+For us the benchmark is simpler: does it save time, reduce confusion, improve coordination, help someone make a better decision? Does the workflow work?
 -->
 
 ---
@@ -384,26 +423,12 @@ layout: quote
 > Benchmarks matter less than **workflows**.
 
 <!--
-A high benchmark score doesn't mean an agent understands your campaign, your norms, or your risk tolerance. Workflow design is where the value lives.
+Say this slowly if you can.
+
+A high benchmark score does not mean an agent understands your campaign, your community norms, your data sensitivity, your risk tolerance, or your actual operational problem.
+
+Workflow design is where the value lives. The process around the model matters more than the model's test score.
 -->
-
----
-layout: quote
----
-
-> A mediocre model with good orchestration often beats a brilliant model with poor context and tooling.
-
-<!--
-People obsess over which model is best. Often the bigger difference is the system around it — clear job, right tools, human in the loop.
--->
-
----
-layout: section
----
-
-# What is OpenClaw?
-
-
 
 ---
 layout: quote
@@ -412,7 +437,11 @@ layout: quote
 > OpenClaw is an **open-source operational AI assistant platform**.
 
 <!--
-OpenClaw isn't just a chatbot — it's infrastructure for assistants that are persistent, messaging-first, and connected to workflows. Giving AI ongoing responsibilities.
+If someone asks for the one-sentence version of OpenClaw, this is it.
+
+OpenClaw is not just a chatbot. It's open-source infrastructure for building AI assistants that are persistent, messaging-first, extensible, and connected to workflows.
+
+You can think of it as a way to give AI ongoing responsibilities — not one-off questions, but jobs that keep running.
 -->
 
 ---
@@ -456,9 +485,15 @@ OpenClaw focuses on:
 </div>
 
 <!--
-Question: "summarise this document." Responsibility: "every Friday, check this folder, summarise, flag urgent, send me a digest."
+Left column — the shift from questions to responsibilities.
 
-That shift is what makes agent systems operational.
+A question is: "summarise this document." A responsibility is: "every Friday, check this folder for new documents, summarise them, flag anything urgent, send me a draft digest."
+
+A question is: "what does this policy mean?" A responsibility is: "monitor these consultation pages and tell us when something relevant opens."
+
+Right column — what OpenClaw focuses on. Persistent agents, messaging-first (Telegram, Discord, etc.), automation and integrations, workflows and memory, extensibility through skills.
+
+That shift from question to responsibility is what makes agent systems operational rather than transactional.
 -->
 
 ---
@@ -516,8 +551,17 @@ Persistent context over time — what makes agents feel **operational** rather t
 </div>
 
 <!--
-Agent: the thing doing the work. Skill: something it can use — search, summarise, message, call an API. Factory: reusable template you swap context into. Gateway: runtime plumbing. Memory: what makes it operational not transactional.
+Agent: the thing doing the work. It reasons, takes actions, uses tools, maintains context, completes tasks.
 
+Skill: a reusable capability the agent can invoke — search the web, summarise a PDF, send a Telegram message, call an API, monitor a channel.
+
+Factory: a reusable template or configuration. Instead of rebuilding the same research assistant every time, you package the pattern — daily briefing bot, moderation assistant, campaign support bot.
+
+Gateway: the runtime plumbing connecting channels, models, plugins, tools, and memory.
+
+Memory: persistent context over time. The difference between a one-off chatbot and an assistant that remembers what it's doing across days and weeks.
+
+Agents are assembled from pieces. Once you know the pieces, the space gets much less mysterious.
 -->
 
 ---
@@ -526,7 +570,11 @@ layout: section
 
 # Agent platforms
 
+<!--
+From here, one slide per always-on agent platform — not chatbots in a tab, not model providers.
 
+ChatGPT and Claude are useful for drafting. They are not persistent operational agents. The question is: what keeps working when you close the laptop? We'll look at OpenClaw, Hermes, NanoClaw, and Kimi Agent.
+-->
 
 ---
 
@@ -564,9 +612,15 @@ Real builds from the community — daily briefings, smart home, PR reviews from 
 </div>
 
 <!--
-I like the Claw ecosystem because people build strange practical things — Telegram bots, PR review, daily briefings, skills on ClawHub. Not polished product launches, people discovering patterns.
+Point to the gallery as each image appears.
 
-Campaigners should be in the room while the technology is still forming.
+PR review from Telegram — someone reviewing a pull request from their phone. Agents UI — the dashboard for managing agents. Wine cellar skill — because of course someone built that. Grafana dashboard — home automation meets personal AI.
+
+These are real community builds, not "hello world" demos. Daily briefings, smart home, skills published to ClawHub for others to reuse.
+
+I like this ecosystem because people build strange, practical things. Not polished product launches — people discovering patterns by building.
+
+Campaigners and organisers should be in the room while the technology is still forming. If the field is being shaped now, the people with real coordination problems should help shape it.
 -->
 
 ---
@@ -595,9 +649,13 @@ OpenClaw went viral almost overnight. **ClawCons** are popping up worldwide — 
 </div>
 
 <!--
-OpenClaw went from niche repo to movement. ClawCons in Tokyo, NYC, London — we hosted London in April, nearly 900 registered. People don't want chatbots, they want agents they can run and extend.
+Something shifted in the last few months. OpenClaw stopped feeling like a niche GitHub repo and started feeling like a movement.
 
-Lobster headbands, claw gestures, Telegram bots on stage. Builder energy.
+ClawCons are happening in Tokyo, New York, London. We hosted London at Encode Hub in early April — nearly 900 people registered for an evening about personal AI agents. Completely oversubscribed.
+
+That tells you about the appetite. People don't just want chatbots. They want agents they can run, extend, connect to their lives.
+
+The community is weird and wonderful — lobster headbands, claw gestures, people demoing Telegram bots and home dashboards on stage. Builder energy, not product launch energy.
 -->
 
 ---
@@ -627,7 +685,13 @@ class: tool-slide-layout
 </ToolSlide>
 
 <!--
-Use OpenClaw for persistent assistants in channels — skills, memory, workflows. Community work happens in Telegram and Discord. Not "ask a question, get an answer" — "create an assistant with a job."
+OpenClaw is the centre of today's workshop.
+
+Runs on your hardware — Telegram, Discord, Slack, WhatsApp, and more. Persistent agents with memory, skills, and scheduled jobs.
+
+Good for community infrastructure because so much community work already happens in messaging spaces. That's where people coordinate.
+
+The important distinction: not "ask a question, get an answer" but "create an assistant with a job." Point people to openclaw.ai, docs.openclaw.ai, clawhub.ai for skills.
 -->
 
 ---
@@ -658,7 +722,13 @@ class: tool-slide-layout
 </ToolSlide>
 
 <!--
-Hermes — same family, more developer-focused. Ecosystem isn't one product. Don't start here unless someone's pairing with you.
+Hermes is another tool in the same family — open-source assistant infrastructure from Nous Research.
+
+More developer-focused and experimental. Multi-channel gateway, growing skill ecosystem. There's even a migration path if you're coming from OpenClaw.
+
+What makes Hermes interesting: it's built around a learning loop — it can create skills from experience, improve them during use, search its own past conversations, build a model of you across sessions.
+
+For this audience: you don't need to start here unless someone's pairing with you. But it's useful to know the ecosystem isn't one product — there are adjacent projects solving similar problems.
 -->
 
 ---
@@ -688,7 +758,13 @@ class: tool-slide-layout
 </ToolSlide>
 
 <!--
-NanoClaw — same idea, smaller footprint. Raspberry Pi, old laptop, safe sandbox. Small is good.
+NanoClaw is the smaller, lighter-weight version in spirit.
+
+Built on Anthropic's Agent SDK — agents run in Linux containers, so there's isolation between the agent and your main system. Much smaller surface area than a full OpenClaw deployment.
+
+Good for Raspberry Pi, old laptops, low-resource machines, or safe local testing when you want a sandbox.
+
+Small is good. Small is understandable. Small is easier to turn off when something goes wrong.
 -->
 
 ---
@@ -717,7 +793,13 @@ class: tool-slide-layout
 </ToolSlide>
 
 <!--
-Kimi's paid agent mode — tools and multi-step tasks in the browser, no deploy. Valid hack path if you didn't bring a server. For persistent Telegram/Discord with memory, OpenClaw on your hardware is the main path.
+Kimi is the browser-first agent path for today.
+
+Important distinction: most browser LLMs are chat. You ask, they answer, you copy-paste. Kimi's paid agent mode is different — tools, multi-step tasks, ongoing jobs in the browser without deploying anything.
+
+That's a valid hack path if you didn't bring a server and don't want to touch a VPS today.
+
+For persistent Telegram or Discord assistants with memory and skills, OpenClaw on your own hardware is still the main path we're teaching.
 -->
 
 ---
@@ -726,8 +808,6 @@ layout: section
 
 # Why this matters
 
-
-
 ---
 layout: quote
 ---
@@ -735,7 +815,11 @@ layout: quote
 > AI is moving from **content generation** into **operational systems**.
 
 <!--
-For years the conversation was content — write this, summarise that. Still useful. The bigger shift is operations: workflows, systems, coordination.
+For the last couple of years, most of the AI conversation has been about content generation — write this, summarise that, draft this email, make an image.
+
+That's still useful. But the more important shift is AI moving into operations — workflows, systems, coordination, things that keep running.
+
+This section is why it matters for the people in this room specifically.
 -->
 
 ---
@@ -785,7 +869,13 @@ It lives **inside your systems** — and keeps showing up.
 </v-clicks>
 
 <!--
-Then: smart autocomplete in a tab. Now: operational infrastructure with a job, tools, memory. Not smarter paragraphs — participation in workflows.
+Walk through both columns — this is the mental model slide.
+
+Then (~2022): brilliant advisor behind a letter slot. You ask, it answers, you do all the work. Paste text in, get text back, copy into Gmail, close the tab, it forgets you. No Telegram, no calendar, no ongoing job.
+
+Now: a deputy with keys, a notebook, and a phone. Agents with ongoing responsibilities. Skills and tools — MCP, APIs, channels. Memory across days and weeks. Factories you swap context into. You steer; it participates in the workflow.
+
+The shift isn't smarter paragraphs. It's participation in workflows.
 -->
 
 ---
@@ -815,7 +905,13 @@ The shift is not smarter writing. It is **participation in the workflow**.
 </div>
 
 <!--
-Same civic task, different relationship. Old model: you're the integration layer — copy, paste, repeat. Agent model: system holds context, you design and supervise.
+Walk through this slowly — same civic task, two completely different relationships to the work.
+
+Old model: council consultation drops. Download PDF, paste into ChatGPT, ask for summary, copy into WhatsApp, repeat next week from scratch. You are the integration layer — copy, paste, remember, repeat.
+
+Agent model: agent watches the site, summarises new posts, remembers your campaign context, sends a Telegram briefing. You reply mid-thread to steer. Factory template reuses the pattern next time.
+
+The shift is not smarter writing. It's participation in the workflow. You design and supervise; the system holds context and keeps the job running.
 -->
 
 ---
@@ -839,9 +935,15 @@ Many organisations will eventually run their own **operational AI layer** — no
 </div>
 
 <!--
-When software operates, organisations change. Not "AI replaces everyone" — what gets easier, what gets automated badly, who gets capacity, what governance do we need?
+Walk each bullet — these are the second-order effects worth thinking about.
 
-Huge boost for campaigns if people who understand the work shape the systems.
+How organisations divide work. What software looks like day to day. The interface shifting from clicking to delegating. Which tasks get automated and which stay human. Where governance and review actually live.
+
+This does not mean "AI replaces everyone." That's boring and politically lazy.
+
+The interesting questions: what work becomes easier? What gets automated badly? Who gets more capacity? Who loses control? What new governance do we need?
+
+Many organisations will eventually run their own operational AI layer — not just a chatbot in a tab. Huge capacity boost for campaigns and civic groups, but only if people who understand the work are involved in shaping the systems.
 -->
 
 ---
@@ -862,7 +964,13 @@ Huge boost for campaigns if people who understand the work shape the systems.
 </div>
 
 <!--
-Repetitive, information-heavy, coordination-heavy work — research, moderation, logistics, onboarding. Not one grand agent, lots of small helpers.
+These are all places where organisations already have repetitive, information-heavy, coordination-heavy work.
+
+Internal research and daily briefings — staying up to date without someone manually reading everything. Moderation and community management — surfacing problems without replacing human judgement. Logistics, scheduling, onboarding — answering the same question for the 50th time.
+
+Consultation and civic participation — making dense institutional language accessible, watching for relevant updates.
+
+Not one grand agent that does everything. Lots of small helpers embedded in everyday systems.
 -->
 
 ---
@@ -871,7 +979,11 @@ layout: section
 
 # Build ideas
 
+<!--
+Help people pick a bounded first project before we get to paths and tooling.
 
+Emphasise: one channel, one job, something boring and testable they'll actually use next week — not an autonomous campaign manager.
+-->
 
 ---
 
@@ -924,7 +1036,21 @@ layout: two-cols
 
 </v-clicks>
 
+<!--
+Left column — walk these as examples, not prescriptions.
 
+Daily briefing: 3–5 sources every morning. Great because it has a clear rhythm and you can tell immediately if it's useful.
+
+Volunteer FAQ: same questions answered once instead of organisers repeating themselves.
+
+Consultation watcher: summarise new posts, flag if action needed — very relevant for campaigners.
+
+Event helper: FAQs, reminders, venue info — events are bounded and messy in predictable ways.
+
+Right column — meeting notes to action items, community digest from a channel, weird bureaucracy bot for fun and learning.
+
+Pick one. Not twelve.
+-->
 
 ---
 layout: section
@@ -942,9 +1068,10 @@ layout: section
 
 ### 1 · Browser agent
 
-<a href="https://kimi.moonshot.cn" target="_blank">Kimi Agent</a> (paid tier)
+<a href="https://kimi.moonshot.cn" target="_blank">Kimi Claw</a> (paid tier - $79/ month)
 
-No server. Agent mode in the browser — tools and multi-step tasks.
+<a href="https://www.zo.computer/" target="_blank">Zo Computer</a> (original open claw)
+
 
 <p class="path-note">ChatGPT & Claude are chat, not persistent agents.</p>
 
@@ -978,13 +1105,15 @@ Install OpenClaw directly — same software, no monthly VPS bill.
 </div>
 
 <!--
-Three paths I've selected for you today to get started.
+Three paths I've selected for you today to get started. Match people to comfort level — not everyone needs a VPS today.
 
-Browser: Kimi Agent if you want zero infrastructure — not the same as chat tools.
+Path 1 — Browser agent. Kimi Agent, paid tier. No server, agent mode in the browser with tools and multi-step tasks. Important: ChatGPT and Claude are chat, not persistent agents. This is the zero-infrastructure option.
 
-VPS: Hostinger or DigitalOcean, both fine — small always-on box plus OpenClaw.
+Path 2 — VPS + OpenClaw. Hostinger around £6–7 a month, DigitalOcean around $6 — both fine, it's a small always-on box. Install OpenClaw, connect Telegram or Discord, it stays running while you sleep. docs.openclaw.ai/install.
 
-Hardware: if you brought a laptop or old machine, install OpenClaw directly and skip the VPS.
+Path 3 — Your own hardware. Old laptop, mini PC, home server. Same OpenClaw software, no monthly VPS bill. Best if someone brought a machine today.
+
+You don't have to pick the hardest path. Pick the one you'll actually finish in the next hour.
 -->
 
 ---
@@ -1013,11 +1142,13 @@ layout: section
 </div>
 
 <!--
-I want you to sit with this honestly — not hype, not dismissal.
+I want you to sit with this honestly — not as hype, not as dismissal.
 
-All true at once. Brittle, weird, inconsistent, chaotic — and still surprisingly capable. Expensive at scale when you throw tokens at everything.
+Click through each word. Brittle — they fail in stupid ways. Weird — confidently wrong in creative ways. Inconsistent — great one day, broken the next. Chaotic — hard to predict. Surprisingly capable — and that's why people are excited. Expensive at scale — tokens add up if you're not careful.
 
-Useful, but it needs structure. Workflow design beats model worship.
+All of these are true at the same time.
+
+The right posture: this is useful, but it needs structure. Workflow design beats model worship.
 -->
 
 ---
@@ -1058,11 +1189,19 @@ This is probably the <strong>worst</strong> agent technology will ever be. The q
 </div>
 
 <!--
-Good agent systems aren't "let the AI figure it out." They're structured — and that's good news for organisers, because you already think in roles, handoffs, escalation, trust.
+Walk the four skill cards.
 
-When something works badly, it's often vague tasks, missing context, permissions too broad — not necessarily a bad model.
+Systems design — the skill isn't prompting, it's designing workflows, context, and operational systems around the model.
 
-And when you think about scale and expensive tokens — keep at the back of your mind: not every general-purpose model is right for every task. There's a future with Mistral, public AI, sovereign models trained on civic data, small language models on specific domains. Worth considering instead of always reaching for the biggest model.
+Workflow-first — clear jobs, constraints, review points. Good news for organisers: you already think in roles, handoffs, escalation, trust. That's agent design language.
+
+Process over model — right input, context, tools, output, human review. When something works badly it's often vague tasks, missing context, permissions too broad — not necessarily a "bad" model.
+
+Guardrails and access — what can it reach, what can it change, who approves, what happens when it's wrong?
+
+Tagline — this is probably the worst agent technology will ever be. And the political question: what systems do we want to build around it?
+
+Keep at the back of your mind: not every general-purpose model is right for every task. There's a future with Mistral, public AI, sovereign models trained on civic data, small language models on specific domains — worth considering instead of always reaching for the biggest, most expensive model when you're thinking about scale and tokens.
 -->
 
 ---
@@ -1081,11 +1220,11 @@ The future probably isn't one superintelligence. It's lots of small agents embed
 </div>
 
 <!--
-I don't think the interesting future is one giant superintelligence doing everything.
+Land this before hack time.
 
-It's lots of small agents — inboxes, community channels, campaign workflows, public institutions, household coordination.
+I don't think the interesting future is one giant superintelligence that does everything. I think the near future is lots of small agents embedded in everyday systems — your inbox, your community channels, your campaign workflows, public institutions, household coordination, admin, research.
 
-That's why being in this room matters. The technology is still forming; people with real coordination problems should shape what gets built.
+That's why it matters to understand this now. And why being in this room matters — the technology is still forming, and people with real coordination problems should help shape what gets built.
 -->
 
 ---
@@ -1093,6 +1232,10 @@ layout: section
 ---
 
 # Hack time!
+
+<!--
+Questions if there are any, then into the job-first framing. Advance to the hack menu slide and leave it up.
+-->
 
 ---
 layout: center
@@ -1132,9 +1275,13 @@ class: text-center every-time-slide
 </div>
 
 <!--
-Don't start with "which tool?" Start with "what's the job?"
+Hack time — don't start with "which tool should I use?" Start with "what's the job?"
 
-Every time something happens, I want the agent to do something, so that some outcome improves. That sentence is the beginning of the workflow.
+Walk through the formula: Every time [something happens], I want the agent to [do something], so that [some outcome improves].
+
+Examples on the slide — council update published → summarise → we know whether to act. Same volunteer question again → answer or route → organisers stop repeating themselves.
+
+Ask people to fill in their own version out loud or on paper before they touch a tool. That sentence is the beginning of the workflow.
 -->
 
 ---
@@ -1164,11 +1311,19 @@ automate <span class="hmw-blank">this problem</span>?
 </div>
 
 <!--
-How might we automate this problem?
+Another frame I use alongside "start with the job": how might we automate this problem?
 
-Who does the task today — could that become an agent's job? What guardrails, what must never happen? What access and tools does it need? Where does a human review or veto?
+Click through each question.
 
-Works alongside "start with the job" — one names the trigger, this names the design questions.
+Who does this task today — could that become an agent's job? Look at the human workflow first.
+
+What guardrails does it need — what must never happen, what lines must not be crossed?
+
+What access, tools, and channels must it have to do the job properly?
+
+Where does a human stay in the loop — review, veto, escalation?
+
+One slide names the trigger, this one names the design questions. Then send people to the hack menu and leave that slide up.
 -->
 
 ---
@@ -1222,3 +1377,11 @@ class: hack-menu-slide
 </div>
 </div>
 </div>
+
+<!--
+Leave this slide up during hacking.
+
+Point people at the menu — pick one project idea, pick one path, build something you might use next week. Flag us down anytime.
+
+Path 1 if zero infrastructure. Path 2 for always-on Telegram or Discord. Path 3 if they brought hardware. Weird bureaucracy bot is a completely legitimate choice.
+-->
